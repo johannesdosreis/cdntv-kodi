@@ -1,0 +1,187 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: plugin.video.cdntv 1.0.0\n"
+"Language: en_GB\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgctxt "#30000"
+msgid "General"
+msgstr ""
+
+msgctxt "#30001"
+msgid "Username"
+msgstr ""
+
+msgctxt "#30002"
+msgid "Password"
+msgstr ""
+
+msgctxt "#30003"
+msgid "Service address (URL)"
+msgstr ""
+
+msgctxt "#30004"
+msgid "Use InputStream Adaptive when available"
+msgstr ""
+
+msgctxt "#30005"
+msgid "Show the current and next programmes (slower)"
+msgstr ""
+
+msgctxt "#30006"
+msgid "All channels"
+msgstr ""
+
+msgctxt "#30007"
+msgid "Enter your CDNTV username and password in the add-on settings."
+msgstr ""
+
+msgctxt "#30008"
+msgid "Invalid username or password"
+msgstr ""
+
+msgctxt "#30009"
+msgid "Open the add-on settings?"
+msgstr ""
+
+msgctxt "#30010"
+msgid "Could not load the channels."
+msgstr ""
+
+msgctxt "#30011"
+msgid "Could not play the channel."
+msgstr ""
+
+msgctxt "#30012"
+msgid "Invalid add-on link."
+msgstr ""
+
+msgctxt "#30013"
+msgid "Now: {title}"
+msgstr ""
+
+msgctxt "#30014"
+msgid "Next: {title}"
+msgstr ""
+
+msgctxt "#30015"
+msgid "Choose a provider"
+msgstr ""
+
+msgctxt "#30016"
+msgid "Provider"
+msgstr ""
+
+msgctxt "#30017"
+msgid "Server address"
+msgstr ""
+
+msgctxt "#30018"
+msgid "Unencrypted HTTP allowed for this server"
+msgstr ""
+
+msgctxt "#30019"
+msgid "Account"
+msgstr ""
+
+msgctxt "#30020"
+msgid "Live TV and programme guide"
+msgstr ""
+
+msgctxt "#30021"
+msgid "Update the Kodi TV playlist and guide in the background"
+msgstr ""
+
+msgctxt "#30022"
+msgid "Programme guide days"
+msgstr ""
+
+msgctxt "#30023"
+msgid "Set up IPTV Simple"
+msgstr ""
+
+msgctxt "#30024"
+msgid "Refresh the Kodi TV playlist and guide"
+msgstr ""
+
+msgctxt "#30025"
+msgid "Provider: {provider}"
+msgstr ""
+
+msgctxt "#30026"
+msgid "Search by provider name or server (leave blank to browse)"
+msgstr ""
+
+msgctxt "#30027"
+msgid "Enter server address manually"
+msgstr ""
+
+msgctxt "#30028"
+msgid "The provider directory is unavailable. You can enter the server address manually."
+msgstr ""
+
+msgctxt "#30029"
+msgid "Only the first 500 providers are shown. Refine your search to see more relevant results."
+msgstr ""
+
+msgctxt "#30030"
+msgid "Enter a valid server name, with an optional port."
+msgstr ""
+
+msgctxt "#30031"
+msgid "A secure HTTPS connection to {host} failed. Allow HTTP for this server? Your password will be sent unencrypted."
+msgstr ""
+
+msgctxt "#30032"
+msgid "This server did not respond as a CDNTV provider."
+msgstr ""
+
+msgctxt "#30033"
+msgid "Could not connect to the server."
+msgstr ""
+
+msgctxt "#30034"
+msgid "Could not check the CDNTV login."
+msgstr ""
+
+msgctxt "#30035"
+msgid "CDNTV login confirmed."
+msgstr ""
+
+msgctxt "#30036"
+msgid "A playlist and guide refresh has been requested."
+msgstr ""
+
+msgctxt "#30037"
+msgid "Install IPTV Simple, then run the setup again."
+msgstr ""
+
+msgctxt "#30038"
+msgid "Create or update the CDNTV instance in IPTV Simple? Other playlists will be kept. IPTV Simple may briefly restart."
+msgstr ""
+
+msgctxt "#30039"
+msgid "Preparing the TV playlist and programme guide…"
+msgstr ""
+
+msgctxt "#30040"
+msgid "The CDNTV instance is configured in IPTV Simple."
+msgstr ""
+
+msgctxt "#30041"
+msgid "Could not configure IPTV Simple."
+msgstr ""
+
+msgctxt "#30042"
+msgid "Choose a provider and enter your CDNTV account before setting up IPTV Simple."
+msgstr ""
+
+msgctxt "#30043"
+msgid "Stop playback before setting up IPTV Simple."
+msgstr ""
+
+msgctxt "#30044"
+msgid "IPTV Simple is disabled now: enabling it will also turn on the other playlists already set up in it."
+msgstr ""

@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<settings version="1">
+    <section id="plugin.video.cdntv">
+        <category id="general" label="30000">
+            <group id="1" label="30016">
+                <setting id="choose_provider" type="action" label="30015">
+                    <level>0</level>
+                    <data>RunPlugin(plugin://plugin.video.cdntv/?action=select_provider)</data>
+                    <control type="button" format="action"><close>true</close></control>
+                </setting>
+                <setting id="provider_name" type="string" label="30016">
+                    <level>0</level>
+                    <default/>
+                    <enable>false</enable>
+                    <constraints><allowempty>true</allowempty></constraints>
+                    <control type="edit" format="string"/>
+                </setting>
+                <setting id="provider_host" type="string" label="30017">
+                    <level>0</level>
+                    <default/>
+                    <enable>false</enable>
+                    <constraints><allowempty>true</allowempty></constraints>
+                    <control type="edit" format="string"/>
+                </setting>
+                <setting id="use_http" type="boolean" label="30018">
+                    <level>2</level>
+                    <default>false</default>
+                    <enable>false</enable>
+                    <control type="toggle"/>
+                </setting>
+                <setting id="base_url" type="string" label="30003">
+                    <level>2</level>
+                    <default/>
+                    <visible>false</visible>
+                    <constraints><allowempty>true</allowempty></constraints>
+                    <control type="edit" format="string"><heading>30003</heading></control>
+                </setting>
+            </group>
+            <group id="2" label="30019">
+                <setting id="username" type="string" label="30001">
+                    <level>0</level>
+                    <default/>
+                    <constraints><allowempty>true</allowempty></constraints>
+                    <control type="edit" format="string"><heading>30001</heading></control>
+                </setting>
+                <setting id="password" type="string" label="30002">
+                    <level>0</level>
+                    <default/>
+                    <constraints><allowempty>true</allowempty></constraints>
+                    <control type="edit" format="string">
+                        <heading>30002</heading>
+                        <hidden>true</hidden>
+                    </control>
+                </setting>
+            </group>
+            <group id="3">
+                <setting id="use_isa" type="boolean" label="30004">
+                    <level>0</level>
+                    <default>true</default>
+                    <control type="toggle"/>
+                </setting>
+                <setting id="show_guide" type="boolean" label="30005">
+                    <level>0</level>
+                    <default>false</default>
+                    <control type="toggle"/>
+                </setting>
+            </group>
+        </category>
+        <category id="pvr" label="30020">
+            <group id="1">
+                <setting id="pvr_enabled" type="boolean" label="30021">
+                    <level>0</level>
+                    <default>true</default>
+                    <control type="toggle"/>
+                </setting>
+                <setting id="epg_days" type="integer" label="30022">
+                    <level>0</level>
+                    <default>3</default>
+                    <constraints><minimum>1</minimum><step>1</step><maximum>7</maximum></constraints>
+                    <control type="spinner" format="integer"/>
+                </setting>
+                <setting id="setup_pvr" type="action" label="30023">
+                    <level>0</level>
+                    <data>RunPlugin(plugin://plugin.video.cdntv/?action=setup_pvr)</data>
+                    <control type="button" format="action"><close>true</close></control>
+                </setting>
+                <setting id="refresh_pvr" type="action" label="30024">
+                    <level>0</level>
+                    <data>RunPlugin(plugin://plugin.video.cdntv/?action=refresh_pvr)</data>
+                    <control type="button" format="action"><close>true</close></control>
+                </setting>
+            </group>
+        </category>
+    </section>
+</settings>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<addon id="plugin.video.cdntv" name="CDNTV" version="2.0.0" provider-name="johannes">
+    <requires>
+        <import addon="xbmc.python" version="3.0.1"/>
+        <import addon="script.module.requests" version="2.22.0"/>
+    </requires>
+    <extension point="xbmc.python.pluginsource" library="default.py">
+        <provides>video</provides>
+    </extension>
+    <extension point="xbmc.service" library="service.py"/>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="pt_BR">TV ao vivo dos provedores da plataforma CDNTV</summary>
+        <summary lang="en_GB">Live TV from providers on the CDNTV platform</summary>
+        <description lang="pt_BR">TV ao vivo dos provedores da plataforma CDNTV, com canais e guia na TV do Kodi.</description>
+        <description lang="en_GB">Watch live TV from providers on the CDNTV platform, with channels and a programme guide in Kodi's TV section.</description>
+        <platform>all</platform>
+        <license>MIT</license>
+        <news>2.0.0 - Seleção de provedor e integração de canais e guia com a TV do Kodi
+1.0.3 - Corrige áudio ausente com InputStream Adaptive
+1.0.2 - Endurece origem HTTPS e guia de programação
+1.0.1 - Textos aparecem mesmo antes de reiniciar o Kodi
+1.0.0 - Versão inicial</news>
+        <assets>
+            <icon>icon.png</icon>
+            <fanart>fanart.jpg</fanart>
+        </assets>
+    </extension>
+</addon>
